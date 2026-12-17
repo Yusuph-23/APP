@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">VaultLedger</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_ledger">Ledger</string>
+    <string name="nav_trends">Trends</string>
+    <string name="nav_planning">Plan &amp; Export</string>
+
+    <!-- Actions & Accessibility -->
+    <string name="cd_add_transaction">Add earning or expense</string>
+    <string name="cd_previous_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_security_status">Vault encryption status and settings</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_delete_transaction">Delete transaction</string>
+    <string name="cd_edit_transaction">Edit transaction</string>
+    <string name="cd_empty_ledger">Empty ledger illustration</string>
+
+    <!-- Security & Offline Status -->
+    <string name="badge_encrypted_offline">AES-256 Vault • Offline</string>
+    <string name="security_sheet_title">Local Vault Security</string>
+    <string name="security_sheet_subtitle">All earnings, expenses, and budgets stay strictly on this device.</string>
+</resources>

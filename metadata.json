@@ -1,0 +1,6 @@
+{
+  "name": "VaultLedger",
+  "description": "Personal offline encrypted income, expense, and monthly budget ledger with spending trend charts and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
